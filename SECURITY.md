@@ -1,6 +1,6 @@
 # Security Policy
 
-Wavoscribe for Android. Last updated 30 November 2026.
+Wavoscribe for Android. Last updated 8 December 2026.
 
 What protects your data, and where each protection stops, written so each claim can be checked.
 What data the app holds and sends is in the [privacy policy](PRIVACY.md).
@@ -47,7 +47,7 @@ mid-dictation, the recording stops there and what was recorded is kept.
   fixed commit. Each file is checked against a size and SHA-256 built into the app before the phone converts
   them into the model file; a file that doesn't match is deleted and refused, and the downloaded files are
   deleted once the model is made.
-- A model is data read by the speech engine, not code. The app does not run anything it downloads.
+- A model is data read by the speech engine (or, in optional Developer mode, the on-device LiteRT-LM runtime), not executable code. Local LLM tools are read-only, refuse paths outside the configured notes folder and refuse non-`.md` files.
 
 ## Models you add
 

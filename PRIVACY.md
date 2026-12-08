@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Wavoscribe for Android. Last updated 30 November 2026.
+Wavoscribe for Android. Last updated 8 December 2026.
 
 **The short version.** Wavoscribe recognizes your speech on your phone. Your voice, your recordings
 and the text made from them never leave it unless you share them yourself. The app has no account,
@@ -43,6 +43,7 @@ never sent anywhere by the app:
   its text with the recording's time and those coordinates. The position is not looked up on the
   network and is deleted with the dictation.
 - **Downloaded models**, your personal dictionary and your settings.
+- **Local LLM models and chat (optional Developer mode).** If you unlock Developer mode and enable *Local LLMs*, any language model you download is stored in the app's private storage until you delete it. The prototype chat and its read-only Markdown note tools run entirely on the phone; chat messages are kept only in memory and cleared when you clear the chat or close the app. When a picked notes folder is configured, the local LLM's read-only tools can read Markdown (`.md`) files inside that folder (skipping hidden `.` folders) to answer your questions on-device; nothing is written or sent over the network.
 - **Model files you add.** A speech model file you add yourself (Settings › Models › *Add a model…*, or
   *Open with* / Share from another app) is copied into the app's private storage, with the name you
   give it, and stays there until you delete it. The file you picked stays where it was; the app does
@@ -57,7 +58,7 @@ The app sets `allowBackup="false"`, so none of this is copied into Android's clo
 
 | Data | Goes to | When |
 |---|---|---|
-| A request for a model file (the file's name; your IP address, as with any download) | Hugging Face (`huggingface.co`) | Only when you tap *Download* for a speech model in Settings › Models, or for the speaker model *Who said what…* uses to tell speakers apart (NVIDIA's Nemotron 3 Diarization), downloaded once. No audio, text or identifier of yours is sent. |
+| A request for a model file (the file's name; your IP address, as with any download) | Hugging Face (`huggingface.co`) | Only when you tap *Download* for a speech model in Settings › Models, for the speaker model *Who said what…* uses to tell speakers apart (NVIDIA's Nemotron 3 Diarization), or for an optional local language model in Settings › Local LLMs (Developer mode). No audio, text, notes or identifier of yours is sent. |
 | Text (which ends with the location when *Add location* was on) or a recording you share | The app you pick in Android's share sheet | Only when you tap *Share as text* or *Share the audio* in a card's ⋯ menu in History. The app you choose then handles it under its own policy. |
 | Your notes (the `.md` files, with their text, date, length, model and place when *Add location* was on) | The folder you picked in Settings › Notes › *Notes folder*, in your phone's shared storage | Only when you pick a folder there (off by default: the notes stay in the app's private storage). Other apps that can read that folder — Obsidian, a file manager, a sync app — can read the notes and may copy them elsewhere, for example to their cloud, under their own policies. Wavoscribe itself sends nothing over the network. |
 | An `.m4a` copy of a recording | The place you pick in Android's file picker (for example Downloads or a cloud drive's folder) | Only when you tap *Save audio as…* in a card's ⋯ menu in History. The file is made on the phone; what happens to it there is up to that place's app. |
