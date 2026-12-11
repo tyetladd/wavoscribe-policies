@@ -1,6 +1,6 @@
 # Security Policy
 
-Wavoscribe for Android. Last updated 8 December 2026.
+Wavoscribe for Android. Last updated 12 December 2026.
 
 What protects your data, and where each protection stops, written so each claim can be checked.
 What data the app holds and sends is in the [privacy policy](PRIVACY.md).
@@ -23,7 +23,9 @@ breached. The one network use is downloading speech models (below).
   grants, and writes only its own notes and the folders it makes there.
 - The app does not add encryption of its own on top. Someone who can unlock your phone, or a rooted
   phone running hostile software, can read it. If that matters to you, turn off Settings › Recording ›
-  *Keep recordings* and delete history you do not need.
+  *Keep recordings* and delete history you do not need; a deleted dictation waits in the Trash for
+  the days Settings › Storage › *Keep deleted notes* says (30 by default) unless you empty it or turn
+  that setting off.
 - `allowBackup="false"`: the data is excluded from Android's cloud backup and device-to-device transfer.
 
 ## The microphone

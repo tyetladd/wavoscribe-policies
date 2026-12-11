@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Wavoscribe for Android. Last updated 8 December 2026.
+Wavoscribe for Android. Last updated 12 December 2026.
 
 **The short version.** Wavoscribe recognizes your speech on your phone. Your voice, your recordings
 and the text made from them never leave it unless you share them yourself. The app has no account,
@@ -42,6 +42,12 @@ never sent anywhere by the app:
   for each dictation — latitude, longitude and how accurate the fix was — and a line at the end of
   its text with the recording's time and those coordinates. The position is not looked up on the
   network and is deleted with the dictation.
+- **Trash.** A dictation you delete in History (or with *Clear all*) is moved, with its note's text
+  and its recording, to a Trash in the app's private storage, never to your notes folder. It stays
+  there for the days Settings › Storage › *Keep deleted notes* says (30 by default; 7 or 90 can be
+  chosen) and is then deleted. Settings › Storage › *Trash* restores a dictation or deletes it at
+  once, and *Empty trash* deletes them all. With the setting *Off*, a deleted dictation is deleted
+  at once and nothing goes to the Trash.
 - **Downloaded models**, your personal dictionary and your settings.
 - **Local LLM models and chat (optional Developer mode).** If you unlock Developer mode and enable *Local LLMs*, any language model you download is stored in the app's private storage until you delete it. The prototype chat and its read-only Markdown note tools run entirely on the phone; chat messages are kept only in memory and cleared when you clear the chat or close the app. When a picked notes folder is configured, the local LLM's read-only tools can read Markdown (`.md`) files inside that folder (skipping hidden `.` folders) to answer your questions on-device; nothing is written or sent over the network.
 - **Model files you add.** A speech model file you add yourself (Settings › Models › *Add a model…*, or
@@ -96,7 +102,9 @@ Nothing else is sent: no audio, no transcripts, no usage statistics, no device i
 ## 6. Retention and deletion
 
 Everything is on your phone and stays until you delete it. Delete a dictation from History and its
-note's file is deleted; deleting the last version of a recording also deletes its audio file. Models, including the
+note's file, with its audio file when no other version of the recording uses it, moves to the Trash
+(section 2), which deletes it after the days you chose (30 by default), or at once with *Keep deleted
+notes* off or *Empty trash*. Models, including the
 ones you added, can be deleted in Settings › Models; for a model you added, the original file you
 picked is not touched. Clearing the app's storage in Android's settings, or uninstalling the app,
 removes all of it, except notes in a folder you picked: those are yours, in shared storage, and stay
