@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Wavoscribe for Android. Last updated 12 December 2026.
+Wavoscribe for Android. Last updated 19 December 2026.
 
 **The short version.** Wavoscribe recognizes your speech on your phone. Your voice, your recordings
 and the text made from them never leave it unless you share them yourself. The app has no account,
@@ -48,8 +48,14 @@ never sent anywhere by the app:
   chosen) and is then deleted. Settings › Storage › *Trash* restores a dictation or deletes it at
   once, and *Empty trash* deletes them all. With the setting *Off*, a deleted dictation is deleted
   at once and nothing goes to the Trash.
-- **Downloaded models**, your personal dictionary and your settings.
+- **Vault.** With the experimental Settings › Developer mode › *Vault* on (off by default), a note you move to
+  the Vault is kept, with its recording, encrypted in the app's private storage, and its plain copies in
+  the app and in your notes folder are deleted, along with any in the Trash. It opens with your
+  fingerprint, face or screen lock, which Android checks: the app only learns that you were recognized
+  and never receives your biometric data. Copies another app made earlier are not touched. The details
+  are in the [security policy](SECURITY.md).
 - **Local LLM models and chat (optional Developer mode).** If you unlock Developer mode and enable *Local LLMs*, any language model you download is stored in the app's private storage until you delete it. The prototype chat and its read-only Markdown note tools run entirely on the phone; chat messages are kept only in memory and cleared when you clear the chat or close the app. When a picked notes folder is configured, the local LLM's read-only tools can read Markdown (`.md`) files inside that folder (skipping hidden `.` folders) to answer your questions on-device; nothing is written or sent over the network.
+- **Downloaded models**, your personal dictionary and your settings.
 - **Model files you add.** A speech model file you add yourself (Settings › Models › *Add a model…*, or
   *Open with* / Share from another app) is copied into the app's private storage, with the name you
   give it, and stays there until you delete it. The file you picked stays where it was; the app does
@@ -64,11 +70,11 @@ The app sets `allowBackup="false"`, so none of this is copied into Android's clo
 
 | Data | Goes to | When |
 |---|---|---|
-| A request for a model file (the file's name; your IP address, as with any download) | Hugging Face (`huggingface.co`) | Only when you tap *Download* for a speech model in Settings › Models, for the speaker model *Who said what…* uses to tell speakers apart (NVIDIA's Nemotron 3 Diarization), or for an optional local language model in Settings › Local LLMs (Developer mode). No audio, text, notes or identifier of yours is sent. |
-| Text (which ends with the location when *Add location* was on) or a recording you share | The app you pick in Android's share sheet | Only when you tap *Share as text* or *Share the audio* in a card's ⋯ menu in History. The app you choose then handles it under its own policy. |
+| A request for a model file (the file's name; your IP address, as with any download) | Hugging Face (`huggingface.co`) | Only when you tap *Download* for a speech model in Settings › Models, for the speaker model *Who said what…* uses to tell speakers apart (NVIDIA's Nemotron 3 Diarization), downloaded once, or for an optional local language model in Settings › Local LLMs (Developer mode). No audio, text, notes or identifier of yours is sent. |
+| Text (which ends with the location when *Add location* was on) or a recording you share | The app you pick in Android's share sheet | Only when you tap *Share as text* or *Share the audio* in a card's ⋯ menu in History, or *Share text…* in the Vault. The app you choose then handles it under its own policy. |
 | Your notes (the `.md` files, with their text, date, length, model and place when *Add location* was on) | The folder you picked in Settings › Notes › *Notes folder*, in your phone's shared storage | Only when you pick a folder there (off by default: the notes stay in the app's private storage). Other apps that can read that folder — Obsidian, a file manager, a sync app — can read the notes and may copy them elsewhere, for example to their cloud, under their own policies. Wavoscribe itself sends nothing over the network. |
 | An `.m4a` copy of a recording | The place you pick in Android's file picker (for example Downloads or a cloud drive's folder) | Only when you tap *Save audio as…* in a card's ⋯ menu in History. The file is made on the phone; what happens to it there is up to that place's app. |
-| Text you copy | Android's clipboard | Only when you tap *Copy* or tap a dictation in History. Other apps you use may read the clipboard. |
+| Text you copy | Android's clipboard | Only when you tap *Copy*, tap a dictation in History, or choose *Copy the text* in the Vault (or *Copy the code* for its recovery code). Other apps you use may read the clipboard. |
 | Whether a dictation is recording or paused (no title, no text, no audio) | Android, which passes it to a connected car or headset | Only while a dictation runs with *Record in the background* on, so the steering wheel's or headset's play/pause button can pause and resume it. |
 
 Hugging Face's handling of download requests is described in
@@ -90,6 +96,7 @@ Nothing else is sent: no audio, no transcripts, no usage statistics, no device i
 - `ACCESS_COARSE_LOCATION`, `ACCESS_FINE_LOCATION` — only with Settings › Recording › *Add location*
   (off by default): when a dictation starts, to put the coordinates in its text and history. The app
   does not use the location in the background.
+- `USE_BIOMETRIC` — only for the Vault: to show Android's own fingerprint, face or screen-lock prompt.
 
 ## 5. What we do not do
 
@@ -107,7 +114,7 @@ note's file, with its audio file when no other version of the recording uses it,
 notes* off or *Empty trash*. Models, including the
 ones you added, can be deleted in Settings › Models; for a model you added, the original file you
 picked is not touched. Clearing the app's storage in Android's settings, or uninstalling the app,
-removes all of it, except notes in a folder you picked: those are yours, in shared storage, and stay
+removes all of it, the Vault included, except notes in a folder you picked: those are yours, in shared storage, and stay
 there until you delete them. We hold no copy, so there is nothing for us to delete.
 
 ## 7. Children

@@ -1,6 +1,6 @@
 # Security Policy
 
-Wavoscribe for Android. Last updated 12 December 2026.
+Wavoscribe for Android. Last updated 19 December 2026.
 
 What protects your data, and where each protection stops, written so each claim can be checked.
 What data the app holds and sends is in the [privacy policy](PRIVACY.md).
@@ -21,12 +21,39 @@ breached. The one network use is downloading speech models (below).
   file manager, Obsidian, a sync app) can read the notes, and Android's sandbox no longer keeps them
   from other apps. The app reaches only that folder, through the access Android's folder picker
   grants, and writes only its own notes and the folders it makes there.
-- The app does not add encryption of its own on top. Someone who can unlock your phone, or a rooted
+- Outside the Vault (below) the app does not add encryption of its own on top. Someone who can unlock your phone, or a rooted
   phone running hostile software, can read it. If that matters to you, turn off Settings › Recording ›
   *Keep recordings* and delete history you do not need; a deleted dictation waits in the Trash for
   the days Settings › Storage › *Keep deleted notes* says (30 by default) unless you empty it or turn
   that setting off.
 - `allowBackup="false"`: the data is excluded from Android's cloud backup and device-to-device transfer.
+
+## The Vault
+
+The Vault is experimental and off until you turn it on (Settings › Developer mode › *Vault*). Notes you
+move into it are encrypted by the app itself.
+
+- **How.** The text, the recording and its word times are each an [age](https://age-encryption.org/v1)
+  file with a post-quantum hybrid key (ML-KEM-768 with X25519). The Vault's secret is kept on the
+  phone in two ways only: encrypted by an Android Keystore key that works only after your fingerprint,
+  a face Android counts as strong, or your screen lock; and encrypted by the recovery code shown to
+  you once. The app does not keep the code.
+- **What moving does.** The encrypted copy is written and read back first. Then the note's `.md` file,
+  its recording and its word times are deleted, copies of that recording's notes in the Trash are
+  deleted, and the app's index is rewritten without the text. If the note's file can't be deleted from
+  a folder you picked, nothing is moved and the app says so. Deleted files are removed as Android removes
+  any file; the app cannot promise that nothing is recoverable from the flash memory with special tools.
+- **When it locks.** When you leave the app, when the screen turns off, and after the idle time in
+  the Vault's settings. The open Vault's screens are excluded from screenshots and the recent-apps preview.
+- **Where it stops.** Copies made before the move (by a sync app, Obsidian's file history, a share or an
+  export) are not touched. Text you copy or share out of the Vault is no longer protected. Anyone who
+  knows your screen lock can open it unless *Open with* is *Biometrics only*. While the Vault is open its
+  notes are in the app's memory, which hostile software on a rooted phone can read. The number of notes,
+  their sizes and dates are not hidden. A keyboard app sees what you type; the app asks it not to learn
+  from it, and the keyboard decides whether to obey.
+- **Losing it.** Turning off the screen lock destroys the Keystore key (with *Biometrics only*, adding a
+  fingerprint does too): then only the recovery code opens the Vault. Without both, nobody can, us
+  included. Uninstalling the app or clearing its storage deletes the Vault.
 
 ## The microphone
 
