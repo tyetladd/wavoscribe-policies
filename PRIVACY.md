@@ -10,7 +10,8 @@ one thing only: downloading the speech models you choose, from Hugging Face.
 ## 1. Who this is about
 
 Wavoscribe ("the app") is a smart voice recorder and dictation app for Android, published on Google Play as
-`com.wavoscribe.app`. This policy explains what the app does with your data. Contact: see section 9.
+`com.wavoscribe.app`; its web page is [8n1.dev/wavoscribe](https://8n1.dev/wavoscribe/). This policy explains
+what the app does with your data. Contact: see section 9.
 
 ## 2. What stays on your device
 
@@ -81,7 +82,8 @@ Hugging Face's handling of download requests is described in
 [its privacy policy](https://huggingface.co/privacy). The downloads use HTTPS.
 
 Nothing else is sent: no audio, no transcripts, no usage statistics, no device identifiers. The
-"Start recording" shortcut on the app's icon only opens the app; it sends nothing.
+"Start recording" shortcut on the app's icon only opens the app; it sends nothing. *Website* and *Privacy*
+in Settings › About open a page in your browser when you tap them; the app adds nothing about you to the link.
 
 ## 4. Permissions
 
