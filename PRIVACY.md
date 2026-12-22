@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Wavoscribe for Android. Last updated 19 December 2026.
+Wavoscribe for Android. Last updated 22 December 2026.
 
 **The short version.** Wavoscribe recognizes your speech on your phone. Your voice, your recordings
 and the text made from them never leave it unless you share them yourself. The app has no account,
@@ -128,4 +128,4 @@ change to what leaves the device will be stated in the app's release notes too.
 
 ## 9. Contact
 
-Questions about this policy: [wavoscribe@sshmanagerpro.app](mailto:wavoscribe@sshmanagerpro.app).
+Questions about this policy: [info@8n1.dev](mailto:info@8n1.dev).

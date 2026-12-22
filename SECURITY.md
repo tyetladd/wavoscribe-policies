@@ -1,6 +1,6 @@
 # Security Policy
 
-Wavoscribe for Android. Last updated 19 December 2026.
+Wavoscribe for Android. Last updated 22 December 2026.
 
 What protects your data, and where each protection stops, written so each claim can be checked.
 What data the app holds and sends is in the [privacy policy](PRIVACY.md).
@@ -102,5 +102,5 @@ the build number, so a build can be traced to its exact source.
 
 ## Reporting a problem
 
-Please report security problems privately to [wavoscribe@sshmanagerpro.app](mailto:wavoscribe@sshmanagerpro.app), not in a public issue. Describe what you
+Please report security problems privately to [info@8n1.dev](mailto:info@8n1.dev), not in a public issue. Describe what you
 found and how to reproduce it; you will get a reply.
