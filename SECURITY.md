@@ -1,9 +1,11 @@
 # Security Policy
 
-Wavoscribe for Android. Last updated 23 December 2026.
+Wavoscribe for Android, iPhone and iPad. Last updated 24 December 2026.
 
 What protects your data, and where each protection stops, written so each claim can be checked.
 What data the app holds and sends is in the [privacy policy](PRIVACY.md).
+The sections below name Android's own parts; what differs on iPhone and iPad is in
+"On iPhone and iPad".
 
 ## The design: nothing to send
 
@@ -87,6 +89,26 @@ deleted, but its row, with the reason, stays in Settings › Models until you de
 engine, which runs on the phone with the app's own permissions and nothing more. These checks are
 on the file's format and size; they do not tell you that a model is accurate or that its maker can
 be trusted, so add only files from sources you trust. Adding a model uses no network connection.
+
+## On iPhone and iPad
+
+The speech engine, the checks on models you add and the Vault's encryption are the same code as
+Android's. What differs:
+
+- **At rest.** The app's data is in its own container, which iOS's sandbox keeps from other apps, under
+  iOS's default file protection: encrypted, and readable once the device has been unlocked after a
+  restart. It is marked to be left out of backups; the settings, the personal dictionary among them,
+  are not.
+- **The Vault's key** is kept in the Keychain, on this device only, given after Face ID, Touch ID or the
+  passcode (or only biometrics, if you choose that). Turning the passcode off destroys it; then only
+  the recovery code opens the Vault.
+- **The open Vault** locks when you leave it or the app, and after its idle time. Its screens are covered
+  in the recent-apps preview, but iOS does not let the app prevent a screenshot you take.
+- **Downloads** use iOS's own downloader and its TLS and trusted certificates, not rustls.
+- **The microphone.** With *Record in the background* off, leaving the app drops the dictation. On, iOS
+  shows its microphone indicator while it records.
+- **Builds** for testers are uploaded to App Store Connect from a recorded commit, which Settings › About
+  shows with the build number.
 
 ## Sharing
 

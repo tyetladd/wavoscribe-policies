@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Wavoscribe for Android. Last updated 22 December 2026.
+Wavoscribe for Android, iPhone and iPad. Last updated 24 December 2026.
 
 **The short version.** Wavoscribe recognizes your speech on your phone. Your voice, your recordings
 and the text made from them never leave it unless you share them yourself. The app has no account,
@@ -10,8 +10,9 @@ one thing only: downloading the speech models you choose, from Hugging Face.
 ## 1. Who this is about
 
 Wavoscribe ("the app") is a smart voice recorder and dictation app for Android, published on Google Play as
-`com.wavoscribe.app`; its web page is [8n1.dev/wavoscribe](https://8n1.dev/wavoscribe/). This policy explains
-what the app does with your data. Contact: see section 9.
+`com.wavoscribe.app`, and for iPhone and iPad, given to testers through Apple's TestFlight; its web page is [8n1.dev/wavoscribe](https://8n1.dev/wavoscribe/). This policy explains
+what the app does with your data. Contact: see section 9. Sections 2 to 4 name Android's own parts;
+what differs on iPhone and iPad is in "On iPhone and iPad" after section 4.
 
 ## 2. What stays on your device
 
@@ -100,11 +101,40 @@ in Settings › About open a page in your browser when you tap them; the app add
   does not use the location in the background.
 - `USE_BIOMETRIC` — only for the Vault: to show Android's own fingerprint, face or screen-lock prompt.
 
+## On iPhone and iPad
+
+The iPhone and iPad app does the same work on the device and, like the Android app, uses the network
+only to download the speech models you choose, from Hugging Face. What differs:
+
+- **Storage.** Recordings, notes, history, the Trash, the Vault and the models are in the app's own
+  container, which other apps cannot read, and are marked to be left out of iCloud and computer
+  backups. Your settings, the personal dictionary among them, are in iOS's standard settings
+  storage, which your device's backups, iCloud's included, may contain.
+- **Notes folder.** A folder you pick (off by default) is reached through iOS's folder picker. If it is
+  in iCloud Drive or another cloud's folder, that service copies the notes under its own policy.
+- **Sharing and copying.** Text and audio go to the app you pick in iOS's share sheet, and an `.m4a`
+  copy to the place you pick in Files. Text you copy goes to iOS's clipboard, which Apple's Universal
+  Clipboard may hand to your own nearby devices; text copied in the Vault is kept to this device.
+- **Permissions.** Microphone: to hear you while a dictation runs. Location, while the app is in use:
+  only with *Add location* (off by default). Face ID: only for the Vault; iOS checks your face or
+  finger and the app never receives biometric data.
+- **Recording in the background** (off by default) uses iOS's audio background mode, and iOS shows its
+  microphone indicator. While a dictation runs, a Live Activity on the Lock Screen and in the Dynamic
+  Island can show its time and whether it is paused, never its text.
+- **Siri and Shortcuts** can start, pause, resume and stop a dictation. What you say to Siri is
+  handled by Apple, under its policy; the dictation itself is not sent to Siri.
+- **TestFlight.** If you test the app through TestFlight, Apple collects crash reports and usage
+  information about the test build, and any feedback you send, and shows them to us, as
+  [Apple describes](https://www.apple.com/legal/privacy/data/en/testflight/). The app itself adds
+  nothing to them.
+- **Deleting.** Deleting the app removes everything in its container, the Vault included; notes in a
+  folder you picked stay there.
+
 ## 5. What we do not do
 
 - No accounts and no sign-in
 - No analytics, advertising or tracking SDKs, and no advertising identifiers
-- No crash reporting or telemetry
+- No crash reporting or telemetry in the app (TestFlight, Apple's, has its own: see "On iPhone and iPad")
 - No cloud speech recognition: every model runs on the phone
 - We do not collect, sell, rent or share personal data, because the app sends us none
 
