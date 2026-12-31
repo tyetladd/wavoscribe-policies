@@ -1,6 +1,6 @@
 # Security Policy
 
-Wavoscribe for Android, iPhone and iPad. Last updated 26 December 2026.
+Wavoscribe for Android, iPhone and iPad. Last updated 31 December 2026.
 
 What protects your data, and where each protection stops, written so each claim can be checked.
 What data the app holds and sends is in the [privacy policy](PRIVACY.md).
@@ -78,6 +78,9 @@ mid-dictation, the recording stops there and what was recorded is kept.
   fixed commit. Each file is checked against a size and SHA-256 built into the app before the phone converts
   them into the model file; a file that doesn't match is deleted and refused, and the downloaded files are
   deleted once the model is made.
+- TinyASR RU-IT is downloaded as two compressed files, the model from `alesha-pro/TinyASR-RU-IT` and its speech
+  detector (Silero VAD) from `TelegramMessenger/TinyASR`, both on Hugging Face, at fixed commits. Each is checked
+  against a size and SHA-256 built into the app before they are unpacked into the model file, as GigaAM v4's are.
 - A model is data read by the speech engine, not code. The app does not run anything it downloads.
 
 ## Models you add
