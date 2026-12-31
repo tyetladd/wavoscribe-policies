@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Wavoscribe for Android, iPhone and iPad. Last updated 26 December 2026.
+Wavoscribe for Android, iPhone and iPad. Last updated 31 December 2026.
 
 **The short version.** Wavoscribe recognizes your speech on your phone. Your voice, your recordings
 and the text made from them never leave it unless you share them yourself. The app has no account,
@@ -44,6 +44,9 @@ never sent anywhere by the app:
   for each dictation — latitude, longitude and how accurate the fix was — and a line at the end of
   its text with the recording's time and those coordinates. The position is not looked up on the
   network and is deleted with the dictation.
+- **Audio files you bring in.** From a file you share to the app or open with it, the app keeps a copy of
+  the sound and, for the note, the date it was recorded and the title written in the file (or the
+  file's name). It reads no other tags: not a location, an author or a picture.
 - **Trash.** A dictation you delete in History (or with *Clear all*) is moved, with its note's text
   and its recording, to a Trash in the app's private storage, never to your notes folder. It stays
   there for the days Settings › Storage › *Keep deleted notes* says (30 by default; 7 or 90 can be
