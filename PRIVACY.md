@@ -88,10 +88,31 @@ Nothing else is sent: no audio, no transcripts, no usage statistics, no device i
 "Start recording" shortcut on the app's icon only opens the app; it sends nothing. *Website* and *Privacy*
 in Settings › About open a page in your browser when you tap them; the app adds nothing about you to the link.
 
+### Internal test builds: online recognition
+
+The builds published on Google Play and the App Store have no online recognition. Builds for our own
+internal testing (their version ends in `-online` on Android) can have it, as an experiment behind
+Settings › Developer mode › *Online recognition*. It is off until the tester adds their own key for a
+service, confirms they are 18 or older and accepts that service's terms. In such a build:
+
+- **What is sent, and when.** Only after the tester picks a service in *Transcribe again…* or *Who said
+  what…* and taps *Send and transcribe*: that one recording, as an `.m4a`; its language, if one is
+  chosen; whether to tell speakers apart, and how many; and, unless *The dictionary's words* is off, the words of the
+  personal dictionary and the built-in terms if those are on. The key goes with the request. As with any
+  connection, the service sees the IP address. Nothing is sent by itself or sent again by itself.
+- **To whom.** The service picked: ElevenLabs ([privacy policy](https://elevenlabs.io/privacy-policy)) or
+  Google's Gemini API ([terms](https://ai.google.dev/gemini-api/terms)). It handles the recording under its own
+  terms: ElevenLabs may use it to improve its models unless that is turned off in the account, and
+  Google may do so, with people listening, when the key's project has no billing.
+- **Afterwards.** The app asks ElevenLabs to delete its transcript and says so if that fails; it asks
+  Google not to store the request. If the tester cancels, or the connection is lost, after the recording
+  has arrived, the app can't ask for the deletion: that is done in the service's account. Either service may still keep logs or backups for a time. We receive nothing.
+- **Never sent:** other recordings, notes, the location, or anything in the Vault.
+
 ## 4. Permissions
 
 - `RECORD_AUDIO` — to hear you while a dictation runs. The microphone is never opened at any other time.
-- `INTERNET` — only to download speech models (section 3).
+- `INTERNET` — only to download speech models, and in internal test builds for online recognition (section 3).
 - `MODIFY_AUDIO_SETTINGS` — only with Settings › Recording › *Microphone* on *Car or headset when
   connected*: to record from a car's or headset's Bluetooth microphone while a dictation runs. Using it
   may pause the car's music, as a call would.
@@ -138,7 +159,7 @@ only to download the speech models you choose, from Hugging Face. What differs:
 - No accounts and no sign-in
 - No analytics, advertising or tracking SDKs, and no advertising identifiers
 - No crash reporting or telemetry in the app (Apple's TestFlight and App Store have their own: see "On iPhone and iPad")
-- No cloud speech recognition: every model runs on the phone
+- No cloud speech recognition in the published app: every model runs on the phone (internal test builds: section 3)
 - We do not collect, sell, rent or share personal data, because the app sends us none
 
 ## 6. Retention and deletion

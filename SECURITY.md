@@ -13,6 +13,24 @@ Speech is recognized on the phone. There is no server of ours, no account and no
 so there is no copy of your audio or text anywhere but your device to be leaked, subpoenaed or
 breached. The one network use is downloading speech models (below).
 
+Builds for our own internal testing can also send a recording to an online service when the tester asks
+for it; the published app can't. The next section is about those builds only.
+
+## Internal test builds: online recognition
+
+- **Out of the published app.** A flag given when the app is built turns it on, and Developer mode and
+  the tester's own key are needed too. The release script sends an Android build with it to Play's
+  internal track only, and refuses to promote it.
+- **The key** the tester enters is encrypted with an Android Keystore key, or kept in the iOS Keychain on
+  that device only. The app shows its last four characters, sends it only to its own service, in a
+  request header, and writes it to no log. Hostile software on a rooted phone could read it.
+  iOS can keep a Keychain item after its app is deleted: tap *Remove* first.
+- **The connection** is HTTPS, checked against the system's certificates, and redirects are not followed.
+  The copy made to send is in the app's private storage and is deleted when the request ends, or
+  before the next one if the app was closed meanwhile.
+- **Where it stops.** Once sent, the recording is protected by the service and the tester's account
+  there, not by the app.
+
 ## Data at rest
 
 - Recordings (16 kHz WAV files), the history database (including the coordinates *Add location*
