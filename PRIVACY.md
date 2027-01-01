@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Wavoscribe for Android, iPhone and iPad. Last updated 31 December 2026.
+Wavoscribe for Android, iPhone and iPad. Last updated 1 January 2027.
 
 **The short version.** Wavoscribe recognizes your speech on your phone. Your voice, your recordings
 and the text made from them never leave it unless you share them yourself. The app has no account,
@@ -60,11 +60,11 @@ never sent anywhere by the app:
   and never receives your biometric data. Copies another app made earlier are not touched. The details
   are in the [security policy](SECURITY.md).
 - **Downloaded models**, your personal dictionary and your settings.
-- **Model files you add.** A speech model file you add yourself (Settings › Models › *Add a model…*, or
-  *Open with* / Share from another app) is copied into the app's private storage, with the name you
-  give it, and stays there until you delete it. The file you picked stays where it was; the app does
+- **Model files you add.** A speech model file you add yourself (Settings › Languages and models › *Add a model file…*; in earlier versions, Settings › Models › *Add a model…*, or
+  *Open with* / Share from another app) is copied into the app's private storage, with the name and the
+  languages you give it, and stays there until you delete it. The file you picked stays where it was; the app does
   not change or delete it. A file that fails the app's check is deleted from the app, but a small
-  record stays in Settings › Models, with the name you gave it, the original file's name and the
+  record stays in Settings › Languages and models, with the name you gave it, the original file's name and the
   reason, until you delete it. Adding a model uses no network connection: you download the file yourself,
   with your own browser.
 
@@ -74,7 +74,7 @@ The app sets `allowBackup="false"`, so none of this is copied into Android's clo
 
 | Data | Goes to | When |
 |---|---|---|
-| A request for a model file (the file's name; your IP address, as with any download) | Hugging Face (`huggingface.co`) | Only when you tap *Download* for a speech model in Settings › Models, or for the speaker model *Who said what…* uses to tell speakers apart (NVIDIA's Nemotron 3 Diarization), downloaded once. No audio, text or identifier of yours is sent. |
+| A request for a model file (the file's name; your IP address, as with any download) | Hugging Face (`huggingface.co`) | Only when you tap *Download* for a speech model in Settings › Languages and models, or for the speaker model *Who said what…* uses to tell speakers apart (NVIDIA's Nemotron 3 Diarization), downloaded once. No audio, text or identifier of yours is sent. |
 | Text (which ends with the location when *Add location* was on) or a recording you share | The app you pick in Android's share sheet | Only when you tap *Share as text* or *Share the audio* in a card's ⋯ menu in History, or *Share text…* in the Vault. The app you choose then handles it under its own policy. |
 | Your notes (the `.md` files, with their text, date, length, model and place when *Add location* was on) | The folder you picked in Settings › Notes › *Notes folder*, in your phone's shared storage | Only when you pick a folder there (off by default: the notes stay in the app's private storage). Other apps that can read that folder — Obsidian, a file manager, a sync app — can read the notes and may copy them elsewhere, for example to their cloud, under their own policies. Wavoscribe itself sends nothing over the network. |
 | An `.m4a` copy of a recording | The place you pick in Android's file picker (for example Downloads or a cloud drive's folder) | Only when you tap *Save audio as…* in a card's ⋯ menu in History. The file is made on the phone; what happens to it there is up to that place's app. |
@@ -168,7 +168,7 @@ Everything is on your phone and stays until you delete it. Delete a dictation fr
 note's file, with its audio file when no other version of the recording uses it, moves to the Trash
 (section 2), which deletes it after the days you chose (30 by default), or at once with *Keep deleted
 notes* off or *Empty trash*. Models, including the
-ones you added, can be deleted in Settings › Models; for a model you added, the original file you
+ones you added, can be deleted in Settings › Languages and models › Models on this phone; for a model you added, the original file you
 picked is not touched. Clearing the app's storage in Android's settings, or uninstalling the app,
 removes all of it, the Vault included, except notes in a folder you picked: those are yours, in shared storage, and stay
 there until you delete them. We hold no copy, so there is nothing for us to delete.
