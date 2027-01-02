@@ -1,11 +1,12 @@
 # Privacy Policy
 
-Wavoscribe for Android, iPhone and iPad. Last updated 1 January 2027.
+Wavoscribe for Android, iPhone and iPad. Last updated 2 January 2027.
 
 **The short version.** Wavoscribe recognizes your speech on your phone. Your voice, your recordings
 and the text made from them never leave it unless you share them yourself. The app has no account,
 no analytics, no advertising, no crash reporting and no tracking of any kind. It uses the network for
-one thing only: downloading the speech models you choose, from Hugging Face.
+one thing only: downloading the speech models you choose, from Hugging Face. On Android, Google Play may
+also show its own rating card, which you can turn off (section 3).
 
 ## 1. Who this is about
 
@@ -88,6 +89,19 @@ Nothing else is sent: no audio, no transcripts, no usage statistics, no device i
 "Start recording" shortcut on the app's icon only opens the app; it sends nothing. *Website* and *Privacy*
 in Settings › About open a page in your browser when you tap them; the app adds nothing about you to the link.
 
+### Ratings and email
+
+- **Rating (Android).** *Rate on Google Play* in Settings › About opens the app's page in Google Play. With
+  *Ask for a rating* on (the default), the app also asks Google Play, at most twice a year and only when you
+  close a note or save an edit, to show its rating card; Google decides whether it appears. The card belongs to Google Play:
+  a rating or review you write in it goes to Google under [its privacy policy](https://policies.google.com/privacy)
+  and is public on the app's page (from a test version, it is shown only to us). The app isn't told whether
+  you wrote one and gives Google none of your notes or recordings. The days on which it asked are kept on the phone.
+- **Email.** *Email us* in Settings › About opens a new message to us in your own email app, with the app's
+  version and build, the system's version and the device's model already in the text. You see them and can
+  delete them. Nothing is sent until you send it there; we then have your message and your address, and use
+  them only to answer you and improve the app.
+
 ### Online recognition (experimental, off by default)
 
 Some builds have online recognition: on Android those whose version, in Settings › About, ends in
@@ -160,7 +174,7 @@ only to download the speech models you choose, from Hugging Face. What differs:
 - No analytics, advertising or tracking SDKs, and no advertising identifiers
 - No crash reporting or telemetry in the app (Apple's TestFlight and App Store have their own: see "On iPhone and iPad")
 - No cloud speech recognition unless you set up online recognition and send a recording yourself (section 3)
-- We do not collect, sell, rent or share personal data, because the app sends us none
+- We do not collect, sell, rent or share personal data, because the app sends us none; we have only what you write to us yourself, in an email or a review
 
 ## 6. Retention and deletion
 
@@ -171,7 +185,8 @@ notes* off or *Empty trash*. Models, including the
 ones you added, can be deleted in Settings › Languages and models › Models on this phone; for a model you added, the original file you
 picked is not touched. Clearing the app's storage in Android's settings, or uninstalling the app,
 removes all of it, the Vault included, except notes in a folder you picked: those are yours, in shared storage, and stay
-there until you delete them. We hold no copy, so there is nothing for us to delete.
+there until you delete them. We hold no copy, so there is nothing for us to delete. An email you sent us is
+deleted if you ask; a review is yours to delete in Google Play.
 
 ## 7. Children
 

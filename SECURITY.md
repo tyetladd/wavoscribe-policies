@@ -1,6 +1,6 @@
 # Security Policy
 
-Wavoscribe for Android, iPhone and iPad. Last updated 1 January 2027.
+Wavoscribe for Android, iPhone and iPad. Last updated 2 January 2027.
 
 What protects your data, and where each protection stops, written so each claim can be checked.
 What data the app holds and sends is in the [privacy policy](PRIVACY.md).
@@ -11,7 +11,8 @@ The sections below name Android's own parts; what differs on iPhone and iPad is 
 
 Speech is recognized on the phone. There is no server of ours and no account, and no cloud recognition
 unless you set it up yourself (next section). Otherwise there is no copy of your audio or text anywhere but your device to be leaked, subpoenaed or
-breached. The one other network use is downloading speech models (below).
+breached. The one other network use of the app is downloading speech models (below). On Android, Google Play's rating
+card, shown rarely and only with Settings › About › *Ask for a rating* on, is drawn and sent by Google Play itself.
 
 Some builds can also send a recording to an online service when you ask for it: on Android those whose
 version ends in `-online`, on iPhone and iPad only our internal test builds. The next section is about
